@@ -19,7 +19,8 @@ Manage products, inventory, payments and shipping.
 
 Features:
 
-Storefront 
+Storefront
+ 
 ⦁	70+ professional themes
 ⦁	Full blogging platform
 ⦁	Brand and customize your online store
@@ -78,10 +79,10 @@ Administration:
 
 Some Disadvantages:
 
-website data is not 100% controlled by the business owner
-limited customizability
-primitive content management system
-Weak catalog scalability for large and complex catalogs
+* website data is not 100% controlled by the business owner
+* limited customizability
+* primitive content management system
+* Weak catalog scalability for large and complex catalogs
 
 
                                           **Magento**
