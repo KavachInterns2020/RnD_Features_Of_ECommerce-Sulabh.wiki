@@ -14,15 +14,15 @@
 * Optimize your product filters
 
 
- * Use large, high quality and contextually relevant imagery
- * Checklist for making sure your product images are looking their best:
- * Use high quality imagery
- * Create large images that can be zoomed
- * Use consistently styled images
- * Show the product in use contextually
- * Display different angles and perspectives on the product
- * Don’t let the image kill the value proposition or messaging of the sales page
- * Use people in your photos when relevant
+   * Use large, high quality and contextually relevant imagery
+   * Checklist for making sure your product images are looking their best:
+   * Use high quality imagery
+   * Create large images that can be zoomed
+   * Use consistently styled images
+   * Show the product in use contextually
+   * Display different angles and perspectives on the product
+   * Don’t let the image kill the value proposition or messaging of the sales page
+   * Use people in your photos when relevant
 
 * Test showing review ratings on your ecommerce category pages
 
